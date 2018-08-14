@@ -25,7 +25,7 @@ This project is the hopeful beginning of an online database of Yiddish poetry. I
     * offer lexicographic analysis tools to enrich (and possibly complicate) the study of this poetry   
 1. embrace crowd-sourcing as the main model of contribution to the databases corpora
 
-The project is currently hosted in two locations: [lider.nu], and [poetry.yiddishbookcenter.org]. All original work for the purpose of this project is open source. If your work is hosted here and you have a problem with it please let us know and **it will be removed ASAP**. If you would like to add to and improve the project, host your own version, modify the analytical functions, or simply download the database you are welcome to. 
+All original work for the purpose of this project is open source. If your work is hosted here and you have a problem with it please let us know and **it will be removed ASAP**. If you would like to add to and improve the project, host your own version, modify the analytical functions, or simply download the database you are welcome to. 
 
 #### The page layout: 
   * The left margin contains a photo relevant to the poem, or the poem's historical context, as well as a short text on the same theme.  
