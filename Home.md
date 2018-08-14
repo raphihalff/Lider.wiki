@@ -57,7 +57,6 @@ We will soon describe how you might host your own version of this project. In th
 
 [lider.nu]
 
-[poetry.yiddishbookcenter.org]
 ***
 ### Contributing
 We hope you will contribute!
