@@ -36,7 +36,7 @@ All original work for the purpose of this project is open source. If your work i
 Any photo can be enlarged by clicking it. Every page has translation buttons to toggle between English and Yiddish. The main page allows you to browse the poems by year, poet, and poem. Click a Yiddish word and various queries are suggested to you. Clicking them will return a graph. 
 ***
 ### Database
-The database can be downloaded by navigating to the [About page](http://לידער.us.org/about.html). We hope to soon enable all enthusiastic individuals to contribute directly to the database. In the meantime, if you would like to see the poem collection grow faster, please [email us](mailto:leyen@לידער.us.org)--there is much to do!
+The database can be downloaded by navigating to the [About page](http://לידער.us.org/about.php). We hope to soon enable all enthusiastic individuals to contribute directly to the database. In the meantime, if you would like to see the poem collection grow faster, please [email us](mailto:leyen@לידער.us.org)--there is much to do!
 ***
 ### Analytics
 Currently the website offers very limited analytical functions. Once tokens are selected, one may:
