@@ -71,5 +71,4 @@ We need:
 For particulars please [email us](mailto:leyen@לידער.us.org).
 
 [לידער.us.org]: http://לידער.us.org
-[poetry.yiddishbookcenter.org]: http://poetry.yiddishbookcenter.org
 [lider.nu]: http://lider.nu
