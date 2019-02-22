@@ -10,6 +10,7 @@
 * [Analytics](#analytics)
 * [Set up](#set-up)
 * [Contributing](#contributing)
+* [Todo](#todo)
 ***
 ### About
 This project is the hopeful beginning of an online database of Yiddish poetry. It aims to: 
@@ -69,6 +70,14 @@ We need:
   * comments and corrections
 
 For particulars please [email us](mailto:leyen@לידער.us.org).
+
+***
+### Todo
+Stuff we are working on right now
+- [] מער װי לידער
+- [] exhibits
+- [] general search feature
+- [] POS tagger
 
 [לידער.us.org]: http://לידער.us.org
 [lider.nu]: http://lider.nu
