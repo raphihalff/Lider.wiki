@@ -74,10 +74,12 @@ For particulars please [email us](mailto:leyen@לידער.us.org).
 ***
 ### Todo
 Stuff we are working on right now
-- [] מער װי לידער
-- [] exhibits
-- [] general search feature
-- [] POS tagger
+- [ ] מער װי לידער
+- [ ] exhibits
+- [ ] general search feature
+- [x] whatever this was, we've accomplished it
+- [ ] POS tagger
+
 
 [לידער.us.org]: http://לידער.us.org
 [lider.nu]: http://lider.nu
